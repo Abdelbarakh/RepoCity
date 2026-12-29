@@ -112,3 +112,8 @@ Optional browser smoke test: install Python Playwright, install Chromium, start 
 ## License
 
 MIT — copyright © 2026 Abdelbarakh (Zellij Studio). See [LICENSE](LICENSE). Third-party libraries retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+
+## Preview releases
+
+[Public pre-releases and source archives](https://github.com/Abdelbarakh/RepoCity/releases) · [Release notes](docs/RELEASE_PREVIEW.md). The animated screenshot preview, when published, is attached to the pre-release; the browser application remains available from the live demo link above.
