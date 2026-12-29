@@ -21,6 +21,10 @@ A local-first software intelligence workbench. Explore a codebase as a 3D city, 
 
 [Mobile layout](assets/screenshots/mobile.png)
 
+
+**Zellij Studio · [Project website](https://abdelbarakh.github.io/RepoCity/about/)** · [Share feedback](https://github.com/Abdelbarakh/RepoCity/issues)
+
+
 ## Zellij Studio
 
 Part of a growing family of independent engineering tools. The shared identity pairs understated, functional interfaces with Moroccan-inspired geometric mosaic marks. See also [ZellijProcess](https://github.com/Abdelbarakh/ZellijProcess).
