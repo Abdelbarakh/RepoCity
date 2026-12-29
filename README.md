@@ -13,6 +13,10 @@
 </p>
 <p align="center"><a href="https://abdelbarakh.github.io/RepoCity/"><strong>Launch web app</strong></a> · <a href="#quick-start-windows">Run locally</a> · <a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#limitations">Limitations</a></p>
 
+<!-- zellij-language-nav -->
+**English** · [العربية](docs/README_ar.md) · [Deutsch](docs/README_de.md) · [Français](docs/README_fr.md) · [हिन्दी](docs/README_hi.md) · [Español](docs/README_es.md) · [Português (Brasil)](docs/README_pt-BR.md) · [简体中文](docs/README_zh-CN.md) · [日本語](docs/README_ja.md) · [한국어](docs/README_ko.md)
+<!-- /zellij-language-nav -->
+
 A local-first software intelligence workbench. Explore a codebase as a 3D city, filter its metrics, and inspect local import relationships. Original Swiss Minimal design.
 
 ![RepoCity desktop — dark theme](assets/screenshots/desktop-dark.png)
