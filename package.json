@@ -1,0 +1,34 @@
+{
+  "name": "repocity",
+  "version": "0.1.0",
+  "description": "Local-first 3D software architecture and code intelligence workbench",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "python -m unittest discover -s tests",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "keywords": [
+    "software-architecture",
+    "code-visualization",
+    "static-analysis",
+    "threejs",
+    "local-first",
+    "zellij-studio"
+  ],
+  "author": "Abdelbarakh \u00b7 Zellij Studio",
+  "type": "module",
+  "dependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "echarts": "^6.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "zustand": "^5.1.1"
+  },
+  "private": true
+}
