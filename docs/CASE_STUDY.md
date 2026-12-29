@@ -85,3 +85,16 @@ Broader parser and alias support, larger regression fixtures, snapshots, a stron
 ![Existing application capture from project repository; synthetic/demo data](../assets/screenshots/desktop-dark.png)
 
 Existing application capture from the repository. It may show the full local edition rather than the separate browser implementation; it is not production evidence.
+
+
+## Portfolio QA snapshot — 29 December 2026
+
+Reviewed commit [`eee5e126c7bc`](https://github.com/Abdelbarakh/RepoCity/commit/eee5e126c7bc50bbfdb181dda9ba99b0995f5dfd). These are observed workflow outcomes for that commit, not a guarantee of current or production reliability.
+
+- [Deploy RepoCity to Pages](https://github.com/Abdelbarakh/RepoCity/actions/runs/52546106537): **success**.
+- [CI](https://github.com/Abdelbarakh/RepoCity/actions/runs/52546106322): **success**.
+- [Engineering quality](https://github.com/Abdelbarakh/RepoCity/actions/runs/52546106428): **success**.
+
+Successful CI is evidence of the exercises actually covered by those jobs, not proof of production readiness.
+
+[Portfolio case study](https://abdelbarakh.github.io/case-studies/repocity/) · [Engineering checks](ENGINEERING.md) · [Current Actions](https://github.com/Abdelbarakh/RepoCity/actions)
