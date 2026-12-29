@@ -2,11 +2,21 @@
 <h1 align="center">RepoCity</h1>
 <p align="center"><strong>Map your code. Understand your architecture.</strong></p>
 <p align="center">A Zellij Studio project by <a href="https://github.com/Abdelbarakh">Abdelbarakh</a> · v0.1.0</p>
+<p align="center">
+  <a href="https://github.com/Abdelbarakh/RepoCity/actions/workflows/ci.yml"><img src="https://github.com/Abdelbarakh/RepoCity/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white&amp;style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white&amp;style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/React-20232A?logo=react&amp;logoColor=61DAFB&amp;style=flat-square" alt="React">
+  <img src="https://img.shields.io/badge/version-0.1.0-426A90?style=flat-square" alt="Version 0.1.0">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-D0A45D?style=flat-square" alt="MIT License"></a>
+</p>
 <p align="center"><a href="#quick-start-windows">Run locally</a> · <a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#limitations">Limitations</a></p>
 
 A local-first software intelligence workbench. Explore a codebase as a 3D city, filter its metrics, and inspect local import relationships. Original Swiss Minimal design.
 
-![RepoCity desktop — actual application](assets/screenshots/desktop.png)
+![RepoCity desktop — dark theme](assets/screenshots/desktop-dark.png)
+
+[Light theme](assets/screenshots/desktop.png) · [Mobile dark](assets/screenshots/mobile-dark.png)
 
 [Mobile layout](assets/screenshots/mobile.png)
 
@@ -32,6 +42,7 @@ Then open http://127.0.0.1:8000. Linux/macOS users can run `bash start.sh`.
 The packaged ZIP includes the built frontend. A source checkout requires Node.js and the build step when `dist/` is absent.
 
 ## Features
+- Complete light and dark themes, including the 3D city, charts and persistent theme preference.
 - Orbit, zoom, reset and pick individual buildings in a genuine Three.js scene.
 - District = module; building = source file; height = selected metric; links = resolved imports.
 - Module/language/search filtering updates city and metrics; charts provide module/language filters.
@@ -84,4 +95,7 @@ Optional browser smoke test: install Python Playwright, install Chromium, start 
 - Complexity is a branch-count estimate, not a standardized cyclomatic complexity score.
 - Git clone requires connectivity. Local-folder imports do not include Git history.
 - Private repositories, SQLite persistence, full security scanning, desktop installer and public deployment are future work.
-- No repository license has been selected yet.
+
+## License
+
+MIT — copyright © 2026 Abdelbarakh (Zellij Studio). See [LICENSE](LICENSE). Third-party libraries retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

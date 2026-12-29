@@ -1,0 +1,4 @@
+* text=auto
+*.png binary
+frontend/demo.json linguist-generated=true
+demo/** linguist-vendored=true
