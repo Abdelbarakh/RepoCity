@@ -3,6 +3,7 @@
 <p align="center"><strong>Map your code. Understand your architecture.</strong></p>
 <p align="center">A Zellij Studio project by <a href="https://github.com/Abdelbarakh">Abdelbarakh</a> · v0.1.0</p>
 <p align="center">
+  <a href="https://abdelbarakh.github.io/RepoCity/"><img src="https://img.shields.io/badge/Live%20App-Open-426A90?style=flat-square" alt="Open live app"></a>
   <a href="https://github.com/Abdelbarakh/RepoCity/actions/workflows/ci.yml"><img src="https://github.com/Abdelbarakh/RepoCity/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white&amp;style=flat-square" alt="TypeScript">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white&amp;style=flat-square" alt="Python">
@@ -10,7 +11,7 @@
   <img src="https://img.shields.io/badge/version-0.1.0-426A90?style=flat-square" alt="Version 0.1.0">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-D0A45D?style=flat-square" alt="MIT License"></a>
 </p>
-<p align="center"><a href="#quick-start-windows">Run locally</a> · <a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#limitations">Limitations</a></p>
+<p align="center"><a href="https://abdelbarakh.github.io/RepoCity/"><strong>Launch web app</strong></a> · <a href="#quick-start-windows">Run locally</a> · <a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#limitations">Limitations</a></p>
 
 A local-first software intelligence workbench. Explore a codebase as a 3D city, filter its metrics, and inspect local import relationships. Original Swiss Minimal design.
 
@@ -23,6 +24,10 @@ A local-first software intelligence workbench. Explore a codebase as a 3D city, 
 ## Zellij Studio
 
 Part of a growing family of independent engineering tools. The shared identity pairs understated, functional interfaces with Moroccan-inspired geometric mosaic marks. See also [ZellijProcess](https://github.com/Abdelbarakh/ZellijProcess).
+
+## Online browser edition
+
+Open [RepoCity on GitHub Pages](https://abdelbarakh.github.io/RepoCity/). Explore the sample project, import a local source folder without uploading its contents, or analyze up to 200 source files from a public GitHub repository (subject to network access and public GitHub API limits). The online edition uses lexical estimates rather than Python AST and does not include Git history. For the full local backend, follow the instructions below.
 
 ## Quick start (Windows)
 
@@ -50,7 +55,7 @@ The packaged ZIP includes the built frontend. A source checkout requires Node.js
 - Overview, architecture, security, quality, activity, settings and JSON export.
 - Public GitHub clone with up to 100 recent commits (requires Git and network).
 - Local folder import. Sample project is bundled and analyzed from source, not randomly generated.
-- Static sample demo can be served from `dist/`; imports require the local Python backend.
+- GitHub Pages browser edition supports sample exploration, local folder analysis and limited public GitHub analysis without Python. The full local backend enables Python AST and Git history.
 
 ## Architecture
 React + TypeScript + Three.js + ECharts + Zustand → FastAPI → bounded static analyzer.
@@ -94,7 +99,7 @@ Optional browser smoke test: install Python Playwright, install Chromium, start 
 - Python and JS/TS internal imports are best-effort; other languages have file size and review indicators only. Dynamic imports, aliases, runtime call graphs and complex module resolution can be incomplete.
 - Complexity is a branch-count estimate, not a standardized cyclomatic complexity score.
 - Git clone requires connectivity. Local-folder imports do not include Git history.
-- Private repositories, SQLite persistence, full security scanning, desktop installer and public deployment are future work.
+- Private repositories, SQLite persistence, full security scanning, desktop installer and hosted Python backend are future work.
 
 ## License
 
