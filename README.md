@@ -31,6 +31,19 @@ A local-first software intelligence workbench. Explore a codebase as a 3D city, 
 **Zellij Studio · [Project website](https://abdelbarakh.github.io/RepoCity/about/)** · [Share feedback](https://github.com/Abdelbarakh/RepoCity/issues)
 
 
+<!-- platform-access:start -->
+## Downloads & quick install
+
+[![Windows: Source](docs/platform-badges/windows.svg)](#quick-start-windows) [![Linux: Source](https://img.shields.io/badge/Linux-Source-555555?style=for-the-badge&logo=linux&logoColor=white)](#quick-start-windows) [![macOS: Source](https://img.shields.io/badge/macOS-Source-555555?style=for-the-badge&logo=apple&logoColor=white)](#quick-start-windows) [![Android: Browser](https://img.shields.io/badge/Android-Browser-21834F?style=for-the-badge&logo=android&logoColor=white)](https://abdelbarakh.github.io/RepoCity/) [![iOS: Browser](https://img.shields.io/badge/iOS-Browser-555555?style=for-the-badge&logo=apple&logoColor=white)](https://abdelbarakh.github.io/RepoCity/) [![Web: Open](https://img.shields.io/badge/Web-Open-165DAB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdelbarakh.github.io/RepoCity/)
+
+- **Desktop:** [Run from source](#quick-start-windows) with Node.js / Python; Windows, Linux and macOS are source-based targets, not published native installers. Compatibility and test coverage vary by OS.
+- **Mobile / Web:** [Open the browser edition](https://abdelbarakh.github.io/RepoCity/) on Android, iPhone/iPad or desktop. The browser edition is not a native APK or iOS app; see the project limitations below.
+
+![Google Play: Not listed](https://img.shields.io/badge/Google%20Play-Not%20listed-666666?style=for-the-badge&logo=googleplay&logoColor=white) ![App Store: Not listed](https://img.shields.io/badge/App%20Store-Not%20listed-666666?style=for-the-badge&logo=appstore&logoColor=white)
+
+No verified store listing is linked. Store badges indicate availability status, not download buttons.
+<!-- platform-access:end -->
+
 ## Zellij Studio
 
 Part of a growing family of independent engineering tools. The shared identity pairs understated, functional interfaces with Moroccan-inspired geometric mosaic marks. See also [ZellijProcess](https://github.com/Abdelbarakh/ZellijProcess).
