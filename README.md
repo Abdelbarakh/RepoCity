@@ -31,6 +31,10 @@ A local-first software intelligence workbench. Explore a codebase as a 3D city, 
 **Zellij Studio · [Project website](https://abdelbarakh.github.io/RepoCity/about/)** · [Share feedback](https://github.com/Abdelbarakh/RepoCity/issues)
 
 
+<!-- technical-navigation:start -->
+**Engineering & technical documentation:** [Engineering quality](docs/ENGINEERING.md) · [Architecture & data flow](docs/ARCHITECTURE.md) · [Inline workflow diagram](#architecture) · [Engineering case study](docs/CASE_STUDY.md) · [CI & build status](https://github.com/Abdelbarakh/RepoCity/actions) · [Tests & verification](#development)
+<!-- technical-navigation:end -->
+
 <!-- platform-access:start -->
 ## Downloads & quick install
 
